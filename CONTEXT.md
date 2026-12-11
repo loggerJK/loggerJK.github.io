@@ -23,6 +23,11 @@
 
 ## Changelog
 
+### 2026-12-11 — Update the homepage availability statement
+
+- Updated `index.html` to describe the author's M.S. candidacy and clarify the timing of research positions and internships in 2027.
+- Added nonbreaking spaces to both date phrases so the year stays with the preceding word on narrow screens.
+
 ### 2026-12-11 — Link the Ask4NV title on the web CV
 
 - In `cv.html`, linked the Ask4NV title to the existing project page using the same markup as the other publications and removed the Paper, Project Page, and Code row.
