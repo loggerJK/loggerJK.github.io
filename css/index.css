@@ -241,7 +241,10 @@ button:focus-visible,
 .cv-page .cv-link-icon { font-size: 0.85em; margin-right: 0.4em; vertical-align: middle; position: relative; top: -1px; }
 .cv-page .cv-section-title { font-family: 'Google Sans', sans-serif; font-size: 1.4em; font-weight: 700; color: var(--gray-900); margin-top: 0; margin-bottom: 1rem; padding-bottom: 0; border-bottom: none; }
 .cv-page .card-section .cv-section-title:first-child { margin-top: 0; }
-.cv-subsection-title { font-family: 'Google Sans', sans-serif; font-size: 1.05em; font-weight: 600; color: var(--gray-700); margin-top: 1.25rem; margin-bottom: 0.6rem; }
+.cv-subsection-title { font-family: 'Google Sans', sans-serif; font-size: 1.2em; font-weight: 600; color: var(--gray-700); }
+.cv-subsection-title, .cv-subsection-header { margin: 1.25rem 0 0.6rem; }
+.cv-subsection-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1rem; }
+.cv-subsection-header .cv-subsection-title, .cv-subsection-header .pub-note { margin: 0; }
 
 .cv-entry { display: flex; flex-direction: row; justify-content: space-between; gap: 1em; margin-bottom: 1.1em; }
 .cv-entry .cv-entry-main { flex: 1; }
@@ -258,7 +261,6 @@ button:focus-visible,
 .publication-compact .pub-main .pub-title a:hover { color: var(--brand); }
 .publication-compact .pub-main .pub-authors { color: var(--gray-700); font-size: 0.88em; margin-top: 0.2em; }
 .publication-compact .pub-main .pub-authors .author-me { font-weight: 600; color: var(--gray-900); }
-.publication-compact .pub-main .pub-desc { color: var(--gray-500); font-size: 0.85em; margin-top: 0.15em; }
 .publication-compact .pub-venue { flex-shrink: 0; text-align: right; color: var(--gray-500); font-size: 0.85em; min-width: 120px; }
 
 /* ── Responsive: stack CV layouts on mobile ─────── */

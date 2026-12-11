@@ -23,6 +23,18 @@
 
 ## Changelog
 
+### 2026-12-11 — Link the Ask4NV title on the web CV
+
+- In `cv.html`, linked the Ask4NV title to the existing project page using the same markup as the other publications and removed the Paper, Project Page, and Code row.
+- Removed the unused `.pub-desc` rule from `css/index.css`. Moved the Hobbies work and its log entries to the local `hobbies` branch.
+- Verified at 390px and 1280px in Chromium that the Ask4NV title opens the project URL and the authors, description, and Under Review label are visible. Checked Hobbies navigation, image enlargement, and focus restoration in the sibling worktree.
+
+### 2026-12-11 — Clarify the web CV publication hierarchy
+
+- Updated `cv.html` and `css/index.css` to distinguish the 22.4px Publications heading, the 19.2px group headings, and the 16px paper titles.
+- Matched the PDF wording, “Ordered by research timeline,” and placed the small gray note at the right end of the International Conference heading row. The note wraps below the heading and aligns left when space is tight.
+- Verified the heading sizes, note alignment, and first-paper spacing in Chrome at 320, 390, 430, 768, and 1280px. Checked the homepage news toggle, publication lightbox, images, and PDF link at 390 and 1280px.
+
 ### 2026-12-11 — Clarify the conference publication order
 
 - **Where:** `cv.html`, `CV_LATEX/CV.tex`, and `CV_LATEX/CV.pdf`.
@@ -36,6 +48,92 @@
 - **What/why:** Corrected the undergraduate GPA to 4.25 / 4.5, placed RAIN-GS last in International Conference as `[C1]`, and updated the other conference numbers and the APPLE reference in the PDF. Commented out the Whisper paper while retaining the Kakao internship, added Ask4NV under Preprints & Under Review, and added the 2026 TVCG reviewer entry from the PhD CV. Linked PDF references directly to individual publications.
 - **Ask4NV:** Matched the web description to the revised single bullet in the LaTeX source and PDF.
 - **Verification:** Rebuilt and inspected all three PDF pages, checked the PDF links and LaTeX log, and verified the web CV and the homepage PDF link, news toggle, and publication lightbox at desktop and mobile widths.
+
+### 2026-12-01 — Revise the PhD CV research focus
+
+- **Where:** `CV_LATEX/PhD/CV.tex` and `CV_LATEX/PhD/CV.pdf`.
+- **What/why:** Added the requested research focus sentence and revised the three entries to Generative Modeling, Multimodal Learning, and 3D Vision.
+- **Verification:** Rebuilt the two-page PDF without LaTeX warnings, verified the wording, and inspected both pages.
+
+### 2026-12-01 — Set PhD CV publication group headings in sans serif
+
+- **Where:** `CV_LATEX/PhD/CV.tex` and `CV_LATEX/PhD/CV.pdf`.
+- **What/why:** Applied Latin Modern Sans Bold to the three publication group headings via `\pubgroup`.
+- **Verification:** Rebuilt the two-page PDF without LaTeX warnings, inspected both pages, and verified the embedded heading font.
+
+### 2026-12-01 — Update research interests in the PhD CV
+
+- **Where:** `CV_LATEX/PhD/CV.tex` and `CV_LATEX/PhD/CV.pdf`.
+- **What/why:** Replaced the research interests with the three requested entries on visual generative modeling, visual representation and multimodal learning, and 3D vision.
+- **Verification:** Rebuilt the two-page PDF without LaTeX warnings and inspected both pages. Each research interest fits on one line.
+
+### 2026-12-01 — Standardize poster labels in the PhD CV
+
+- **Where:** `CV_LATEX/PhD/CV.tex` and `CV_LATEX/PhD/CV.pdf`.
+- **What/why:** Used `Venue Year, Poster` for all six accepted papers and kept the Wild3D workshop name in its label. Ask4NV is listed as `Under Review`.
+- **Verification:** Rebuilt the two-page PDF without LaTeX warnings, inspected both pages, and checked all six poster labels in the extracted text.
+
+### 2026-12-01 — Add Ask4NV to the PhD CV
+
+- **Where:** `CV_LATEX/PhD/CV.tex` and `CV_LATEX/PhD/CV.pdf`.
+- **What/why:** Added Ask4NV as `[P1]` in `Preprints & Under Review` for the PhD CV, using the arXiv title and author order. Marked the paper `Under Review` as requested and included links to the preprint, project page, and repository.
+- **Verification:** Rebuilt the three-page PDF without LaTeX warnings, inspected all pages, and verified the three link targets on page 2.
+
+### 2026-11-01 — Refresh Gen Media CV and cover-letter draft
+
+- **Where:** `CV_LATEX/local/applications/Google_Research Engineer_Gen Media_DeepMind/CV.tex` and `CV.pdf`, plus the existing Gen Media `초안.md` cover letter in Obsidian `2027 취업/Google/`.
+- **What/why:** Applied the writing decisions agreed during the Commercial Intelligence revision. Added the four (co-)first-author paper record to the opening, used three research-interest entries with paper/venue labels, restored the public CV's Kakao/Samsung experience sentences, split technical skills into two bullets, and removed prose semicolons. Kept Gen Media's NoiseRefine/HeadHunter/APPLE/UMM publication priority. Rewrote the cover letter into five paragraphs (349 words) connecting diffusion/flow research and practical application development with generative-media quality, control, efficiency and users' creative needs. Commercial-journey motivation was not copied to this role.
+- **Verification:** Compiled 3-page PDF with no final-pass warnings and visually reviewed all pages. Checked extracted text, internal references, source/output copy equality and preservation of the public and Commercial Intelligence CVs.
+
+
+### 2026-11-01 — Restore original experience wording and remove semicolons
+
+- **Where:** Commercial Intelligence application `CV.tex` and `CV.pdf` under `CV_LATEX/local/applications/Google_Research Scientist_Gemini Commercial Intelligence_DeepMind/`.
+- **What/why:** At the user's request, restored the Kakao and Samsung experience bullets verbatim from the public CV source. Removed semicolons from publication prose using periods or coordinating phrases. Preserved the user's latest Research Interests edits, `(co-)first-author` wording and split Technical Skills bullets from the working copy.
+- **Verification:** Rebuilt 3-page PDF without final-pass warnings and visually reviewed all pages. Confirmed the experience sentences match the public source and extracted PDF text contains no semicolons.
+
+
+### 2026-11-01 — Add co-first-author publication record to Commercial Intelligence introduction
+
+- **Where/what:** Updated the first two Research Interests sentences in `CV_LATEX/local/applications/Google_Research Scientist_Gemini Commercial Intelligence_DeepMind/CV.tex`. The opening now states Visual Generative AI/UMM research during the M.S. and four co-first-author papers at NeurIPS, ICLR, CVPR and ECCV; the second sentence explicitly identifies diffusion/flow-based efficient and controllable generation alongside multimodal understanding/generation.
+- **Verification:** Rebuilt 3-page PDF without final-pass warnings; visually checked page 1 and confirmed rendered pages 2–3 are identical to the previously reviewed version. Saved matching source/PDF copies in the application directory.
+
+
+### 2026-11-01 — Rebuild Commercial Intelligence research interests around visual generation
+
+- **Where:** Commercial Intelligence application `CV.tex` and `CV.pdf` under `CV_LATEX/local/applications/Google_Research Scientist_Gemini Commercial Intelligence_DeepMind/`.
+- **Why/what:** Following the user's agreed outline, introduced diffusion/flow-based Visual Generative AI as the M.S. research background, followed by efficient/controllable generation, multimodal understanding/generation, and future Gemini work supporting users' commercial journeys. Consolidated the interests into three entries: Efficient & Controllable Generation (NoiseRefine/HeadHunter), Multimodal Understanding & Generation (UMM), and Applied Generative Modeling (APPLE/Samsung background face anonymization). Preserved the user's latest wording edits outside Research Interests.
+- **Verification:** Rebuilt and visually reviewed all 3 PDF pages; no final-pass warnings; extracted text and internal references checked. Content from Availability onward was preserved from the latest working copy.
+
+
+### 2026-11-01 — Align Commercial Intelligence CV with revised cover-letter motivation
+
+- **Where:** `CV_LATEX/local/applications/Google_Research Scientist_Gemini Commercial Intelligence_DeepMind/CV.tex` and `CV.pdf` only, plus this log.
+- **Why/what:** Broadened the research introduction and explicitly connected future multimodal-model work to users' commercial journeys. Added paper names with venue/year to the UMM, diffusion/flow and editing interest entries; inserted a line break for the long diffusion references. Added the observed stronger transfer with a shared Transformer backbone and unified visual encoder to the UMM description. Updated the revision date to November 1, 2026. Retained education, availability, publication order and other experience/skills.
+- **Verification:** Rebuilt 3-page PDF with no final-pass warnings, visually reviewed all pages, checked extracted text and all 9 internal reference targets. The public CV, Gen Media CV and cover letter were not edited.
+
+
+### 2026-10-31 — Create two Google DeepMind application CVs and cover-letter drafts
+
+- **Why:** Prepare separate applications for Research Engineer, Gen Media (114469614724752070) and Research Scientist, Gemini Commercial Intelligence (72530409325241030), using the current public CV as the factual baseline and previous cover letters as style references.
+- **Application CVs:** Created `CV_LATEX/local/applications/Google_Research Engineer_Gen Media_DeepMind/CV.tex` and `CV.pdf`, emphasizing diffusion/flow methods, editing and implementation; created `CV_LATEX/local/applications/Google_Research Scientist_Gemini Commercial Intelligence_DeepMind/CV.tex` and `CV.pdf`, emphasizing UMM transfer, evaluation and post-training. Both retain M.S. completion in February 2027 and the public CV's availability wording. Image editing, multimodal understanding/generation, audio generation and 3D vision are separate research-interest entries.
+- **Cover letters:** Created two English `CoverLetter - [role] - 초안.md` files under the Obsidian `2027 취업/Google/` folder, following the research-example structure of existing letters. Did not invent years of framework use, product launches, or RL/recommendation experience.
+- **Verification:** Both PDFs compile to 3 pages with no final-pass warnings; all pages visually inspected. Text extraction, 9 internal links and 25 external-link targets per PDF checked. Existing public CV source/PDF and reference letters remain unchanged. Application-only files remain Git-ignored; live website content was not edited.
+
+
+### 2026-10-30 — Correct NoiseRefine wording in the public CV
+
+- **Why:** The NoiseRefine bullet introduced an ungrammatical clause (`identifying low-frequency components transform...`). The user accepted `showing that...` as the replacement.
+- **`CV_LATEX/CV.tex`:** Changed the clause to `showing that low-frequency components transform Gaussian noise...` and updated `\lastupdate` to October 30, 2026.
+- **`CV_LATEX/CV.pdf`:** Rebuilt the linked PDF with `latexmk -pdf CV.tex`. Confirmed 3 pages, the updated date and sentence in extracted text, and visually checked pages 1–2; no new layout issue or final-pass LaTeX warning. `git diff --check` passed.
+
+### 2026-10-24 — Document application-specific CV variants
+
+- Updated root `AGENTS.md` to distinguish the public `CV_LATEX/CV.tex` and `CV.pdf` from Git-ignored, posting-specific copies under `CV_LATEX/local/applications/` and the separate `local/phd/` variant. This prevents contributors from treating local application CVs as the website's linked CV.
+
+### 2026-10-24 — Add repository contributor guide
+
+- Added root `AGENTS.md` after confirming it did not exist. It documents the live static site layout, local preview and CV build commands, code conventions, manual verification, and commit/PR practices for contributors.
 
 ### 2026-08-12 — cv.html Preprints 섹션의 Whisper 항목 재노출 (주석 해제)
 
