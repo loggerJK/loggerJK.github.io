@@ -23,6 +23,20 @@
 
 ## Changelog
 
+### 2026-12-11 — Clarify the conference publication order
+
+- **Where:** `cv.html`, `CV_LATEX/CV.tex`, and `CV_LATEX/CV.pdf`.
+- **What/why:** Added “Ordered by research timeline, most recent first.” under International Conference to explain the ordering.
+- **PDF layout:** Moved the note onto the same line as the conference heading and aligned it with the right margin. Rebuilt the PDF and checked the spacing above the first paper.
+- **Verification:** Inspected the three-page PDF and checked placement in desktop and mobile Chrome previews.
+
+### 2026-12-11 — Update the public CV
+
+- **Where:** `CV_LATEX/CV.tex`, `CV_LATEX/CV.pdf`, and `cv.html`.
+- **What/why:** Corrected the undergraduate GPA to 4.25 / 4.5, placed RAIN-GS last in International Conference as `[C1]`, and updated the other conference numbers and the APPLE reference in the PDF. Commented out the Whisper paper while retaining the Kakao internship, added Ask4NV under Preprints & Under Review, and added the 2026 TVCG reviewer entry from the PhD CV. Linked PDF references directly to individual publications.
+- **Ask4NV:** Matched the web description to the revised single bullet in the LaTeX source and PDF.
+- **Verification:** Rebuilt and inspected all three PDF pages, checked the PDF links and LaTeX log, and verified the web CV and the homepage PDF link, news toggle, and publication lightbox at desktop and mobile widths.
+
 ### 2026-08-12 — cv.html Preprints 섹션의 Whisper 항목 재노출 (주석 해제)
 
 - 배경: 사용자가 "cv.html Preprint 섹션에 *Exploring Whisper as a Continuous Tokenizer for Text-to-Speech* 를 의도적으로 누락해놨었는데 다시 추가하자"고 요청. 2026-07-07 작업에서 `index.html`·`cv.html` 양쪽 Whisper 항목을 주석 처리했었으나, 그 사이 `CV_LATEX/CV.tex`에서는 이 항목이 `[P2]`로 다시 live 상태(`CV.tex:241-248`, Preprints 그룹)가 되어 **cv.html만 뒤처져 있던 상태**였음. Plan mode에서 AskUserQuestion으로 스코프 확정: **cv.html 한 파일만**.

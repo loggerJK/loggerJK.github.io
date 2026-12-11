@@ -57,7 +57,7 @@
 
 %==================== MACROS ====================
 % Update this whenever you edit the CV content (do NOT use \today).
-\newcommand{\lastupdate}{October 30, 2026}
+\newcommand{\lastupdate}{December 11, 2026}
 \newcommand{\cvgap}{\hspace{1.5em}}
 
 \newcommand{\cvheader}{%
@@ -127,6 +127,7 @@
   \begingroup
   \setlength{\parfillskip}{0pt}%
   \noindent\begin{minipage}{\linewidth}%
+  \phantomsection
   \setlength{\tabcolsep}{0pt}%
   \noindent
   \begin{tabularx}{\linewidth}{@{}>{\RaggedRight\arraybackslash}X @{\hspace{1.5em}} r@{}}
@@ -173,9 +174,9 @@ Having started my research career in 3D vision as an undergraduate researcher, I
 Key research areas include:
 \begin{cvbullets}
   \item Diffusion \& Flow-based Generative AI
-  (Visual Generation, Guidance, Sampling)
+  (Visual Generation, Controllable Guidance, Efficient Sampling)
   [\hyperref[HeadHunter]{NeurIPS'25}, \hyperref[NoiseRefine]{ICLR'26},
-   \hyperref[APPLE]{CVPR'26}, \hyperref[Whisper]{Kakao}]
+   \hyperref[APPLE]{CVPR'26}, Kakao]
   \item Multimodal Understanding \& Generation
   (VLMs, UMMs)
   [\hyperref[UMM]{ECCV'26}]
@@ -215,7 +216,7 @@ Key research areas include:
 \cventry{B.S. in Computer Science and Engineering}{Mar. 2019 -- Feb. 2025}
         {Korea University}{}
 \begin{cvbullets}
-  \item GPA: 4.24 / 4.5
+  \item GPA: 4.25 / 4.5
   \item Double Major in Statistics
   \item Leave of Absence for R.O.K. Military Service (Dec. 2020 -- Jun. 2022)
   \item Undergraduate Research Intern @ \href{https://cvlab.kaist.ac.kr}{CVLAB}
@@ -226,14 +227,23 @@ Key research areas include:
 \largesection{Experience}
 \cventry{Kakao}{Mar. 2026 -- Jun. 2026}{Research Intern}{\textit{Seoul, Korea}}
 \begin{cvbullets}
-  \item Developed a Whisper-based continuous speech tokenizer and an autoregressive diffusion TTS system, adapting diffusion modeling to high-dimensional speech representations \hyperref[Whisper]{[P1]}.
+  \item Developed a Whisper-based continuous speech tokenizer and an autoregressive diffusion TTS system, adapting diffusion modeling to high-dimensional speech representations.
 \end{cvbullets}
 
 \largesection{Projects}
 \cventry{SAMSUNG}{Aug. 2025 -- Oct. 2025}{Research Collaboration}{\textit{Seoul, Korea}}
 \begin{cvbullets}
-  \item Developed a diffusion-based attribute-preserving face-swapping framework with Samsung Electronics for background face anonymization \hyperref[APPLE]{[C3]}.
+  \item Developed a diffusion-based attribute-preserving face-swapping framework with Samsung Electronics for background face anonymization \hyperref[APPLE]{[C4]}.
 \end{cvbullets}
+
+%-------------------- TECHNICAL SKILLS --------------------
+\largesection{Technical Skills}
+\begin{cvbullets}
+  \item \textbf{Programming:} Python, C/C++
+  \item \textbf{ML Frameworks \& Tools:} PyTorch, Hugging Face (Diffusers, Transformers, Accelerate), Git, Linux
+  \item \textbf{Model Training \& Optimization:} LoRA Fine-tuning, Distributed Training (PyTorch DDP, NCCL), Mixed-Precision Training
+\end{cvbullets}
+
 
 
 %-------------------- PUBLICATIONS --------------------
@@ -243,25 +253,18 @@ Key research areas include:
 
 
 % \vspace{-10pt}
-\pubgroup{International Conference}
-% \vspace{-3pt}
-
+{\parfillskip=0pt
+ \pubgroup{International Conference\hfill
+   {\normalfont\small\color{cvgray}Ordered by research timeline}}}
 
 \pubitem{[C5]}
-  {\label{RAIN-GS}RAIN-GS: Relaxing Accurate Initialization Constraint for 3D Gaussian Splatting}
-  {\publinks{https://arxiv.org/abs/2403.09413}{https://cvlab-kaist.github.io/RAIN-GS/}{https://github.com/cvlab-kaist/RAIN-GS}}
-  {Jaewoo Jung\eqc, Jisang Han\eqc, Honggyu An\eqc, \me{Jiwon Kang}\eqc, Seonghoon Park\eqc, Seungryong Kim\corr}
-  {IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027).}
-  {\item Analyzed why 3D Gaussian Splatting critically depends on accurate SfM initialization, showing that limited Gaussian transport and missing low-frequency scene structure prevent robust coarse-to-fine optimization from random or noisy point clouds. \item Proposed \textit{RAIN-GS} with Sparse-Large-Variance initialization, progressive Gaussian low-pass filtering, and Adaptive Bound-Expanding Split, enabling 3DGS to train from sub-optimal or random point clouds with performance comparable to or better than SfM initialization.}
-
-\pubitem{[C4]}
   {\label{UMM}Transferability Between Understanding and Generation in Unified Multimodal Models}
   {\publinks{https://arxiv.org/abs/2607.04423}{https://cvlab-kaist.github.io/UMM_Transferability/}{https://github.com/cvlab-kaist/UMM_Transferability}}
   {\me{Jiwon Kang}\eqc, Heeji Yoon\eqc, Jaewoo Jung, Jaewon Min, Minkyeong Jeon, Biyeon Hwang, Sangwon Jung\corr, Seungryong Kim\corr}
   {European Conference on Computer Vision (ECCV 2026).}
   {\item Investigated cross-task transferability between image understanding and generation in Unified Multimodal Models, revealing that its strength strongly depends on architecture and emerges most clearly with a fully shared Transformer backbone and unified visual encoder. \item Leveraged understanding-to-generation transfer as a practical post-training strategy to improve targeted generative capabilities, including counting, spatial relations, and text rendering, while mitigating the distribution shift and quality degradation caused by direct generation fine-tuning.}
 
-\pubitem{[C3]}
+\pubitem{[C4]}
   {\label{APPLE}APPLE: Attribute-Preserving Pseudo-Labeling for Diffusion-Based Face Swapping}
   {\publinks{https://arxiv.org/abs/2601.15288}{https://cvlab-kaist.github.io/APPLE/}{https://github.com/cvlab-kaist/APPLE}}
   {\me{Jiwon Kang}\eqc, Yeji Choi\eqc, JoungBin Lee, Wooseok Jang, Jinhyeok Choi, Taekeun Kang, Yongjae Park, Myungin Kim, Seungryong Kim\corr}
@@ -270,19 +273,26 @@ Key research areas include:
   \item Constructed high-fidelity pseudo-triplets with the teacher and used them to train a direct-editing student under clean attribute conditions. The resulting model achieved state-of-the-art attribute preservation with competitive identity transfer, consistently performing on or near the Pareto frontier across datasets.}
   % {\small\color{linkblue}\href{https://arxiv.org/abs/2601.15288}{Paper}~\textbar~\href{https://cvlab-kaist.github.io/APPLE/}{Project Page}}
 
-\pubitem{[C2]}
+\pubitem{[C3]}
   {\label{NoiseRefine}A Noise is Worth Diffusion Guidance}
   {\publinks{https://arxiv.org/abs/2412.03895}{https://cvlab-kaist.github.io/NoiseRefine/}{https://github.com/cvlab-kaist/NoiseRefine}}
   {Donghoon Ahn\eqc, \me{Jiwon Kang}\eqc, Sanghyun Lee, Jaewon Min, Wooseok Jang, Minjae Kim, Hyungwon Cho, Sayak Paul, SeonHwa Kim, Eunju Cha\corr, Kyong Hwan Jin\corr, Seungryong Kim\corr}
   {International Conference on Learning Representations (ICLR 2026).}
   {\item Revealed that high-quality guidance-free generation is largely determined by the initial noise, showing that low-frequency components transform Gaussian noise into a favorable noise space for unguided denoising. \item Proposed \textit{NoiseRefine}, which learns to refine the initial noise once before sampling, reproducing guidance-level generation quality without additional guidance passes while reducing inference cost and requiring only 50K text-image pairs for training.}
 
-\pubitem{[C1]}
+\pubitem{[C2]}
   {\label{HeadHunter}Where and How to Perturb: On the Design of Perturbation Guidance in Diffusion and Flow Models}
   {\publinks{https://arxiv.org/abs/2506.10978}{https://cvlab-kaist.github.io/HeadHunter/}{https://github.com/cvlab-kaist/HeadHunter}}
   {Donghoon Ahn\eqc, \me{Jiwon Kang}\eqc, Sanghyun Lee, Minjae Kim, Wooseok Jang, Jaewon Min, Sangwu Lee, Sayak Paul, Seungryong Kim\corr}
   {Conference on Neural Information Processing Systems (NeurIPS 2025).}
   {\item Conducted the first head-level analysis of attention perturbation guidance in Diffusion Transformers, revealing that individual attention heads exhibit specialized and compositional effects on visual concepts such as structure, lighting, style, and texture. \item Proposed \textit{HeadHunter} to iteratively select attention heads for arbitrary user-defined objectives and \textit{SoftPAG} to continuously control perturbation strength, enabling fine-grained quality and style guidance on SD3 and FLUX.1 with compact head subsets and negligible inference overhead.}
+
+\pubitem{[C1]}
+  {\label{RAIN-GS}RAIN-GS: Relaxing Accurate Initialization Constraint for 3D Gaussian Splatting}
+  {\publinks{https://arxiv.org/abs/2403.09413}{https://cvlab-kaist.github.io/RAIN-GS/}{https://github.com/cvlab-kaist/RAIN-GS}}
+  {Jaewoo Jung\eqc, Jisang Han\eqc, Honggyu An\eqc, \me{Jiwon Kang}\eqc, Seonghoon Park\eqc, Seungryong Kim\corr}
+  {IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027).}
+  {\item Analyzed why 3D Gaussian Splatting critically depends on accurate SfM initialization, showing that limited Gaussian transport and missing low-frequency scene structure prevent robust coarse-to-fine optimization from random or noisy point clouds. \item Proposed \textit{RAIN-GS} with Sparse-Large-Variance initialization, progressive Gaussian low-pass filtering, and Adaptive Bound-Expanding Split, enabling 3DGS to train from sub-optimal or random point clouds with performance comparable to or better than SfM initialization.}
 
 \pubgroup{Workshop}
 
@@ -296,30 +306,32 @@ Key research areas include:
 \pubgroup{Preprints \& Under Review}
 
 \pubitem{[P1]}
-  {\label{Whisper}Exploring Whisper as a Continuous Tokenizer for Text-to-Speech}
-  {} % TODO: add links
-  {\me{Jiwon Kang}, Heeji Yoon, Woo-Young Kang, Sunghun Kang, Jihwan Eom, Jaeyeol Jeon, Byungseok Roh, Seungryong Kim\corr}
+  {\label{Ask4NV}Can Learning to Answer Spatial Questions Improve Novel-View Generation?}
+  {\publinks{https://arxiv.org/abs/2610.20610}{https://cvlab-kaist.github.io/Ask4NV/}{https://github.com/cvlab-kaist/Ask4NV}}
+  {Jahyeok Koo, Hyeonseo Yu, Seungho Jang, Jaewoo Jung, \me{Jiwon Kang}, Seokju Cho, Seungryong Kim\corr}
   {Under Review.}
-  {\item Inspired by the success of RAE in the vision domain, explored whether ASR-supervised audio representations (Whisper) could be repurposed as generative representations for TTS.
-  % \item Developed (1) a Whisper-based continuous tokenizer and (2) an autoregressive diffusion-based TTS model that generates Whisper features, enabling intelligible speech synthesis.
-  \item Demonstrated that frozen Whisper features support feed-forward, variable-length, multi-speaker reconstruction, showing that ASR-supervised semantic representations retain acoustic information for direct waveform reconstruction.
+  {\item Showed that training on understanding tasks (3D question answering, and visual grounding) improves novel-view generation quality, enhancing image fidelity and geometric consistency across in-domain and out-of-domain.
+  %  \item Showed that joint training strengthens cross-view correspondence in the model's VAE features.
+   }
 
-  \item Built an autoregressive diffusion-based TTS system that directly models Whisper features and showed that RAE-inspired adaptations for high-dimensional representations improve their training efficiency, enabling intelligible speech generation.
-
-  }
-  %  \item Work done during a research internship at Kakao.}
+% \pubitem{[P1]}
+%   {\label{Whisper}Exploring Whisper as a Continuous Tokenizer for Text-to-Speech}
+%   {} % TODO: add links
+%   {\me{Jiwon Kang}, Heeji Yoon, Woo-Young Kang, Sunghun Kang, Jihwan Eom, Jaeyeol Jeon, Byungseok Roh, Seungryong Kim\corr}
+%   {Under Review.}
+%   {\item Inspired by the success of RAE in the vision domain, explored whether ASR-supervised audio representations (Whisper) could be repurposed as generative representations for TTS.
+%   % \item Developed (1) a Whisper-based continuous tokenizer and (2) an autoregressive diffusion-based TTS model that generates Whisper features, enabling intelligible speech synthesis.
+%   \item Demonstrated that frozen Whisper features support feed-forward, variable-length, multi-speaker reconstruction, showing that ASR-supervised semantic representations retain acoustic information for direct waveform reconstruction.
+%
+%   \item Built an autoregressive diffusion-based TTS system that directly models Whisper features and showed that RAE-inspired adaptations for high-dimensional representations improve their training efficiency, enabling intelligible speech generation.
+%
+%   }
+%   %  \item Work done during a research internship at Kakao.}
 
 
 %-------------------- INVITED TALKS (TODO) --------------------
 % \section{Invited Talks}
 % \cventry{Talk Title}{Date}{Hosting Venue}{}
-
-%-------------------- ACADEMIC SERVICES (TODO) --------------------
-% \section{Academic Services}
-% {\bfseries Conference Reviewer}
-% \begin{cvbullets}
-%   \item Conference Name (ACRONYM), Year
-% \end{cvbullets}
 
 %-------------------- TEACHING (TODO: confirm) --------------------
 % \section{Teaching Experience}
@@ -329,12 +341,6 @@ Key research areas include:
 % \end{cvbullets}
 
 
-%-------------------- TECHNICAL SKILLS / COURSEWORK (TODO) --------------------
-% \section{Technical Skills}
-% \begin{cvbullets}
-%   \item Programming: Python, C/C++
-%   \item Frameworks: PyTorch, JAX
-% \end{cvbullets}
 
 %-------------------- HONORS --------------------
 \vspace{5pt}
@@ -346,6 +352,12 @@ Key research areas include:
 \end{cvbullets}
 
 % TODO(confirm): \cventry{1st Place, Seoul Asan Hospital HeLP Challenge (Stroke DWI Segmentation)}{Oct. 2021}{}{}
+
+%-------------------- ACADEMIC SERVICES --------------------
+\largesection{Academic Services (Reviewer)}
+\begin{cvbullets}
+  \item IEEE Transactions on Visualization and Computer Graphics (TVCG), 2026
+\end{cvbullets}
 
 %-------------------- EXTRACURRICULAR --------------------
 \largesection{Extracurricular Activities}
