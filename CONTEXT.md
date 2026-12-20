@@ -23,6 +23,10 @@
 
 ## Changelog
 
+### 2026-12-19 — Standardize the website degree title
+
+- Updated the homepage introduction, web CV heading, search and social descriptions, and homepage JSON-LD to use `M.S. Student`, in line with the web CV’s education entry.
+
 ### 2026-12-11 — Update the homepage availability statement
 
 - Updated `index.html` to describe the author's M.S. candidacy and clarify the timing of research positions and internships in 2027.
