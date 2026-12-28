@@ -23,6 +23,20 @@
 
 ## Changelog
 
+### 2026-12-28 — Link Ask4NV from the public CV research interests
+
+- Added `ICLR'27` to Multimodal Understanding & Generation in `CV_LATEX/CV.tex`, linked it to Ask4NV, and rebuilt the public PDF.
+
+### 2026-12-28 — Record Ask4NV acceptance in the PhD CV
+
+- Moved Ask4NV to the top of International Conference as `[C6]` with the venue label `ICLR 2027, Poster` in the local `CV_LATEX/PhD/CV.tex` and rebuilt its PDF. Reviewed both pages and confirmed that Availability remains hidden.
+
+### 2026-12-28 — Hide PDF availability and record Ask4NV acceptance
+
+- Commented out the Availability paragraph in `CV_LATEX/CV.tex` and rebuilt the public `CV_LATEX/CV.pdf`.
+- Moved Ask4NV to the top of International Conference in `cv.html` and the public PDF CV, with ICLR 2027 as the venue and `[C6]` as the PDF entry number.
+- Reviewed all three PDF pages and checked the homepage PDF link and the web CV's Ask4NV project link in Chrome, including an iPhone 16 preview.
+
 ### 2026-12-28 — Comment out the homepage availability statement
 
 - Commented out (rather than deleted) the `hero-availability` paragraph on `index.html` ("As an M.S. candidate, I am actively seeking research engineer/scientist positions starting in February 2027, as well as internship opportunities in 2027.") so it can be restored later; the older commented-out availability line and the `.hero-availability` CSS rules were left untouched.
