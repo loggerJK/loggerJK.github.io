@@ -23,6 +23,16 @@
 
 ## Changelog
 
+### 2026-12-28 — Hide paper descriptions on the web CV
+
+- Commented out the seven visible publication description lists in `cv.html` so the publication list shows each paper's title, authors, and venue.
+
+### 2026-12-28 — Hide the Kakao internship from the homepage and public CV
+
+- Commented out the Experience section in `index.html`, `cv.html`, and `CV_LATEX/CV.tex`, and hid the Kakao internship announcement in the homepage News list. The Samsung collaboration still appears under Projects.
+- Rebuilt `CV_LATEX/CV.pdf` with the existing publication edits.
+- Reviewed all three PDF pages and checked both web pages in Chromium at 1280px and 390px. Verified the homepage news toggle, publication lightbox, and PDF link. The browser test used the repository's archived jQuery because the CDN was unreachable in the test environment.
+
 ### 2026-12-28 — Link Ask4NV from the public CV research interests
 
 - Added `ICLR'27` to Multimodal Understanding & Generation in `CV_LATEX/CV.tex`, linked it to Ask4NV, and rebuilt the public PDF.
