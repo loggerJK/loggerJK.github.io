@@ -23,6 +23,10 @@
 
 ## Changelog
 
+### 2026-12-28 — Comment out the homepage availability statement
+
+- Commented out (rather than deleted) the `hero-availability` paragraph on `index.html` ("As an M.S. candidate, I am actively seeking research engineer/scientist positions starting in February 2027, as well as internship opportunities in 2027.") so it can be restored later; the older commented-out availability line and the `.hero-availability` CSS rules were left untouched.
+
 ### 2026-12-19 — Standardize the website degree title
 
 - Updated the homepage introduction, web CV heading, search and social descriptions, and homepage JSON-LD to use `M.S. Student`, in line with the web CV’s education entry.
