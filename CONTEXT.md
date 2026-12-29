@@ -23,6 +23,16 @@
 
 ## Changelog
 
+### 2026-12-29 — Add Ask4NV to the homepage publications
+
+- Added Ask4NV as an ICLR paper under 2027 in `index.html`, using the supplied `images/Ask4NV.png` figure and the publication details already listed in the CV.
+- Checked the homepage and web CV in Chromium at 1280px and 390px, including the new figure, lightbox, News toggle, and local PDF link. The preview used the archived jQuery copy.
+
+### 2026-12-29 — Split the PhD CV research interests
+
+- Updated `CV_LATEX/PhD/CV.tex` to list Visual Generative Modeling, Visual Representation Learning, Multimodal Learning, and 3D Vision. Added Generative Representation Learning and Cross-Task Knowledge Transfer, and kept the ECCV link with Multimodal Learning.
+- Rebuilt `CV_LATEX/PhD/CV.pdf` and inspected both pages. Verified that all seven conference links point to their individual publications and that external URLs were preserved.
+
 ### 2026-12-28 — Hide paper descriptions on the web CV
 
 - Commented out the seven visible publication description lists in `cv.html` so the publication list shows each paper's title, authors, and venue.
